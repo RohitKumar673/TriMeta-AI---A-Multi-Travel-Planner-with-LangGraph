@@ -1,1 +1,1 @@
-# TriMeta-AI--A-Multi-Travel-Planner-with-LangGraph
+# TripMeta-AI--A-Multi-Travel-Planner-with-LangGraph
